@@ -262,9 +262,9 @@ export function TaskDashboard() {
                   </div>
 
                   <div className="flex items-center gap-6">
-                    <div className="text-sm text-muted-foreground">
+                    {/* <div className="text-sm text-muted-foreground">
                       {task.formats.xlsx} xlsx, {task.formats.csv} csv, {task.formats.txt} txt, {task.formats.mail} mail
-                    </div>
+                    </div> */}
 
                     <Badge variant={task.loadType === "Direct load" ? "default" : "secondary"}>{task.loadType}</Badge>
 
